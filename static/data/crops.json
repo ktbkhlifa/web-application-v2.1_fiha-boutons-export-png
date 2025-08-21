@@ -1,0 +1,51 @@
+[
+    {
+        "name": "Asparagus",
+        "dli_min": 12,
+        "dli_max": 20,
+        "temp_min": 22,
+        "temp_max": 28
+    },
+    {
+        "name": "Lettuce",
+        "dli_min": 10,
+        "dli_max": 17,
+        "temp_min": 15,
+        "temp_max": 22
+    },
+    {
+        "name": "Spinach",
+        "dli_min": 10,
+        "dli_max": 15,
+        "temp_min": 14,
+        "temp_max": 20
+    },
+    {
+        "name": "Broccoli",
+        "dli_min": 15,
+        "dli_max": 25,
+        "temp_min": 16,
+        "temp_max": 24
+    },
+    {
+        "name": "Basil",
+        "dli_min": 12,
+        "dli_max": 20,
+        "temp_min": 20,
+        "temp_max": 30
+    },
+    {
+        "name": "Tomato",
+        "dli_min": 20,
+        "dli_max": 30,
+        "temp_min": 21,
+        "temp_max": 29
+    },
+    {
+        "name": "Chili Pepper",
+        "dli_min": 18,
+        "dli_max": 28,
+        "temp_min": 24,
+        "temp_max": 32
+    }
+]
